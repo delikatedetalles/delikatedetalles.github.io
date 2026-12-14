@@ -2,7 +2,7 @@
 
 Página web de **Deli'Kate**, tienda de detalles en Villa del Rosario (Norte de Santander): peluches, desayunos sorpresa, flores eternas, ramos y detalles. Los pedidos se envían por WhatsApp.
 
-- Página: https://sauremk.github.io/delikate/
+- Página: https://delikatedetalles.github.io/
 - Instagram: [@delikate.reposteria](https://www.instagram.com/delikate.reposteria/)
 
 ## Catálogo
