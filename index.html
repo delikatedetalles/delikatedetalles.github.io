@@ -101,7 +101,7 @@ html.bajo nav.links a[aria-current=page]{background:var(--rubor)}
 #cnt.bump{animation:bump .6s var(--res)}
 
 /* ===== Inicio: globos en el cielo rosado ===== */
-.hero{padding:0 var(--gut);background:linear-gradient(var(--cielo) 30%,var(--cielo2));overflow:hidden;isolation:isolate}
+.hero{position:relative;padding:0 var(--gut);background:linear-gradient(var(--cielo) 30%,var(--cielo2));overflow:hidden;isolation:isolate}
 .hero .in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);min-height:min(760px,calc(100svh - 72px));align-items:center;gap:20px}
 .hero .lee{padding:30px 0 150px;position:relative;z-index:4;color:#4A2415}
 :root.oscuro .hero .lee{color:#FFE9F1}
@@ -127,7 +127,7 @@ html.bajo nav.links a[aria-current=page]{background:var(--rubor)}
   .hero .lee{padding:22px 0 0}
   .hero h1{font-size:clamp(46px,14.2vw,84px)}
   .hero .sub{margin:14px 0 20px}
-  .globos{position:relative;width:100%;height:min(128vw,620px);margin-top:14px}
+  .globos{position:relative;width:100%;height:min(128vw,725px);margin-top:26px}
   .globo.g1{width:min(47%,270px);left:46%;top:0}.globo.g2{width:min(34%,190px);left:3%;top:15%}
 }
 @keyframes flota{from{transform:translateY(8px) rotate(-1.6deg)}to{transform:translateY(-16px) rotate(1.8deg)}}
@@ -1053,7 +1053,7 @@ window.dkSonar=sonar;
 let tic=false;addEventListener("scroll",()=>{if(tic)return;tic=true;requestAnimationFrame(()=>{document.documentElement.classList.toggle("bajo",scrollY>30);paralaje();tic=false})},{passive:true});
 
 /* ===== Los globos suben al bajar por la página ===== */
-const globos=$$(".globo"),paralaje=()=>{if(!quieto&&scrollY<1100)globos.forEach(g=>g.style.setProperty("--y",scrollY*g.dataset.v))};
+const globos=$$(".globo"),paralaje=()=>{if(!quieto&&scrollY<1100)globos.forEach(g=>g.style.setProperty("--y",scrollY*g.dataset.v*(innerWidth>900?1:.25)))};
 
 /* ===== Burbuja líquida en las pestañas y el selector ===== */
 const burbujaEn=(cont,sel,claseLista)=>{if(!cont)return;const b=document.createElement("span");b.className="burbuja";cont.prepend(b);
